@@ -1,0 +1,6 @@
+{
+  "name": "BRIEFREADY",
+  "description": "The Clarity Studio — AI-powered requirement intelligence that turns scattered client conversations into structured, editable project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
